@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+
+# Environments
+.env
+.venv
+venv/
+.env*/
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+!notebooks/*.ipynb
+
+# Data & artifacts
+runs/
+License-Plate-Recognition-11/
+data/
+outputs/
+*.pt
+*.pth
+*.onnx
+*.h5
+*.ckpt
+*.weights
+*.csv
+*.tsv
+*.parquet
+*.zip
+*.tar
+*.gz
+*.bz2
+*.7z
+*.rar
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
